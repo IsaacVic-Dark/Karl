@@ -1,0 +1,29 @@
+[
+    {
+        "id": "153b156d0869f05e",
+        "date": "2026-12-29",
+        "type": "Breakfast",
+        "food": "Jumbo Oats",
+        "grams": 100,
+        "created": "2026-12-29T09:27:23+03:00",
+        "calories": 370,
+        "protein": 11.9,
+        "fat": 7.4,
+        "carbohydrates": 59,
+        "fibre": 10
+    },
+    {
+        "id": "84e8ecf9dd2837c9",
+        "date": "2026-12-29",
+        "type": "Breakfast",
+        "food": "Banana",
+        "quantity": 2,
+        "unit": "each",
+        "created": "2026-12-29T09:42:21+03:00",
+        "calories": 200,
+        "protein": 2.2,
+        "fat": 0.6,
+        "carbohydrates": 46,
+        "fibre": null
+    }
+]
