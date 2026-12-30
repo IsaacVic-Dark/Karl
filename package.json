@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "scripts": {
+    "css": "tailwindcss -i assets/input.css -o assets/app.css --minify",
+    "css:watch": "tailwindcss -i assets/input.css -o assets/app.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^4",
+    "@tailwindcss/cli": "^4"
+  }
+}
