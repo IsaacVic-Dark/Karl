@@ -2,7 +2,9 @@
 
 date_default_timezone_set('Africa/Nairobi');
 
-require_once __DIR__ . '/db.php';
+const FOODS_FILE = __DIR__ . '/data/data.json';
+const MEALS_FILE = __DIR__ . '/data/meals.json';
+const LOCK_FILE  = __DIR__ . '/data/.lock';
 
 // Stored key => [label, unit, decimals]
 const NUTRIENTS = [
